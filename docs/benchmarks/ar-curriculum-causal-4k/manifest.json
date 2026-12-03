@@ -1,0 +1,49 @@
+{
+  "process": "x_t=0.85*x_(t-1)+sqrt(1-0.85^2)*N(0,1); stationary x_0; one variable",
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "split_lengths": [
+    1024,
+    256,
+    256
+  ],
+  "steps": 4000,
+  "curriculum_steps": 2000,
+  "window": 32,
+  "batch_size": 16,
+  "lr": 0.002,
+  "weight_decay": 0.001,
+  "arms": [
+    "original_mix",
+    "short_gaps",
+    "tail_only",
+    "mixed_fixed",
+    "mixed_curriculum"
+  ],
+  "checkpoint_selection": "mean causal validation NMSE across random cells and 8-step blocks, every 200 updates",
+  "attention_policy": "historical training interior gaps: bidirectional; training tails: causal; validation/test: causal AND physical prefix truncation",
+  "deployment": "online patching: prior timestamps' visible observations are available; future observations and hidden truth never supplied",
+  "training_data": "same 1024 points per seed, same initialized parameters and random window stream across arms",
+  "versions": {
+    "python": "3.12.10",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.5.5"
+  },
+  "source_hashes": {
+    "benchmarks/ar_curriculum.py": "86b6fc8f1e1f06894793ba930f793fc4d4acc02e0558bad5a5568362f61e51db",
+    "src/axial_core/__init__.py": "1e7b22bd04912b55429e0f6ade480c515810c025dab274aed86e5c1ee84af31d",
+    "src/axial_core/attention.py": "df34aae72e54afcdaf715d06a555f0a709b22228097db47a7f90ec8588020a86",
+    "src/axial_core/checkpoint.py": "f3d59db3d8beee9e9337735f60e4abd41d92f85b1ba1a039901be861158a5ec3",
+    "src/axial_core/config.py": "6675c30b308c245e079ffefdeb6da1b130804509e75ffa5c7076098b25df0cbd",
+    "src/axial_core/data.py": "47a6f4bb17b668b06170da3428da1c016e7af5f7c878cdc181c93d5add385466",
+    "src/axial_core/inference.py": "d56112315b37926f6507fa3a1e2128623f8e7f1e960028f18b0509fe2446fdaf",
+    "src/axial_core/masking.py": "4446cefc96e976efe69af81aeea0c26338fda1c0eb31eda14f5cf0f3c8ace13c",
+    "src/axial_core/model.py": "ec95f2d89e8b9cda0e21d2ba5daef57dce655856fe3972a65fe21a0bb28dda8e",
+    "src/axial_core/scaling.py": "ffece5f98b1ff212b713246ee6258fb62a6dd5288aa452fbcaac31b4d563ff34",
+    "src/axial_core/tables.py": "40c4b4feb1ccc54439362622320825520f8da96160c6540c1b6c508c207e9146",
+    "src/axial_core/training.py": "e0135a571324092e33dd52a08956c5439b5c5c9670e7f3152ef21ba9f99334c0"
+  }
+}

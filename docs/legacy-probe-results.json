@@ -1,0 +1,8 @@
+{
+  "unobserved_nan_reaches_output": true,
+  "unobserved_filler_changes_output_max_abs": 62.14622116088867,
+  "encoder_layers_start_identical": true,
+  "odd_model_dimension_error": "RuntimeError: The expanded size of the tensor (4) must match the existing size (5) at non-singleton dimension 1.  Target sizes: [8, 4].  Tensor sizes: [8, 5]",
+  "zero_ratio_still_masks": 4,
+  "empty_allowed_loss_requires_grad": false
+}

@@ -1,0 +1,282 @@
+[
+  {
+    "model": "original_mix",
+    "steps_since_last_observation": 1,
+    "nmse_mean": 0.1975014342689069
+  },
+  {
+    "model": "original_mix",
+    "steps_since_last_observation": 2,
+    "nmse_mean": 0.38079817935176613
+  },
+  {
+    "model": "original_mix",
+    "steps_since_last_observation": 3,
+    "nmse_mean": 0.60198544414316
+  },
+  {
+    "model": "original_mix",
+    "steps_since_last_observation": 4,
+    "nmse_mean": 0.9307833316788927
+  },
+  {
+    "model": "original_mix",
+    "steps_since_last_observation": 5,
+    "nmse_mean": 0.9880784310951861
+  },
+  {
+    "model": "original_mix",
+    "steps_since_last_observation": 6,
+    "nmse_mean": 1.12121388079096
+  },
+  {
+    "model": "original_mix",
+    "steps_since_last_observation": 7,
+    "nmse_mean": 0.9063534922906067
+  },
+  {
+    "model": "original_mix",
+    "steps_since_last_observation": 8,
+    "nmse_mean": 0.9256004553283148
+  },
+  {
+    "model": "short_gaps",
+    "steps_since_last_observation": 1,
+    "nmse_mean": 0.23876531258523395
+  },
+  {
+    "model": "short_gaps",
+    "steps_since_last_observation": 2,
+    "nmse_mean": 0.4807888915038831
+  },
+  {
+    "model": "short_gaps",
+    "steps_since_last_observation": 3,
+    "nmse_mean": 0.7987763541305718
+  },
+  {
+    "model": "short_gaps",
+    "steps_since_last_observation": 4,
+    "nmse_mean": 1.0323213359353887
+  },
+  {
+    "model": "short_gaps",
+    "steps_since_last_observation": 5,
+    "nmse_mean": 1.1313811640364713
+  },
+  {
+    "model": "short_gaps",
+    "steps_since_last_observation": 6,
+    "nmse_mean": 1.3247695152892363
+  },
+  {
+    "model": "short_gaps",
+    "steps_since_last_observation": 7,
+    "nmse_mean": 1.0720957474695287
+  },
+  {
+    "model": "short_gaps",
+    "steps_since_last_observation": 8,
+    "nmse_mean": 1.038575805971271
+  },
+  {
+    "model": "tail_only",
+    "steps_since_last_observation": 1,
+    "nmse_mean": 0.5137369234314534
+  },
+  {
+    "model": "tail_only",
+    "steps_since_last_observation": 2,
+    "nmse_mean": 0.4570398923988102
+  },
+  {
+    "model": "tail_only",
+    "steps_since_last_observation": 3,
+    "nmse_mean": 0.5747104870113389
+  },
+  {
+    "model": "tail_only",
+    "steps_since_last_observation": 4,
+    "nmse_mean": 0.8393346744512377
+  },
+  {
+    "model": "tail_only",
+    "steps_since_last_observation": 5,
+    "nmse_mean": 0.9723213644051576
+  },
+  {
+    "model": "tail_only",
+    "steps_since_last_observation": 6,
+    "nmse_mean": 1.0608556305922363
+  },
+  {
+    "model": "tail_only",
+    "steps_since_last_observation": 7,
+    "nmse_mean": 0.9371218509105007
+  },
+  {
+    "model": "tail_only",
+    "steps_since_last_observation": 8,
+    "nmse_mean": 0.8543286491683499
+  },
+  {
+    "model": "mixed_fixed",
+    "steps_since_last_observation": 1,
+    "nmse_mean": 0.3171050857914766
+  },
+  {
+    "model": "mixed_fixed",
+    "steps_since_last_observation": 2,
+    "nmse_mean": 0.38913456152503073
+  },
+  {
+    "model": "mixed_fixed",
+    "steps_since_last_observation": 3,
+    "nmse_mean": 0.542880066250912
+  },
+  {
+    "model": "mixed_fixed",
+    "steps_since_last_observation": 4,
+    "nmse_mean": 0.8129895302128999
+  },
+  {
+    "model": "mixed_fixed",
+    "steps_since_last_observation": 5,
+    "nmse_mean": 0.8678342923755727
+  },
+  {
+    "model": "mixed_fixed",
+    "steps_since_last_observation": 6,
+    "nmse_mean": 0.9233800659720687
+  },
+  {
+    "model": "mixed_fixed",
+    "steps_since_last_observation": 7,
+    "nmse_mean": 0.8185601572428437
+  },
+  {
+    "model": "mixed_fixed",
+    "steps_since_last_observation": 8,
+    "nmse_mean": 0.7745167253842693
+  },
+  {
+    "model": "mixed_curriculum",
+    "steps_since_last_observation": 1,
+    "nmse_mean": 0.3400398036213961
+  },
+  {
+    "model": "mixed_curriculum",
+    "steps_since_last_observation": 2,
+    "nmse_mean": 0.4056355833388245
+  },
+  {
+    "model": "mixed_curriculum",
+    "steps_since_last_observation": 3,
+    "nmse_mean": 0.5196026776941816
+  },
+  {
+    "model": "mixed_curriculum",
+    "steps_since_last_observation": 4,
+    "nmse_mean": 0.750690953760435
+  },
+  {
+    "model": "mixed_curriculum",
+    "steps_since_last_observation": 5,
+    "nmse_mean": 0.8664865062325319
+  },
+  {
+    "model": "mixed_curriculum",
+    "steps_since_last_observation": 6,
+    "nmse_mean": 0.9122118394923548
+  },
+  {
+    "model": "mixed_curriculum",
+    "steps_since_last_observation": 7,
+    "nmse_mean": 0.728353136112486
+  },
+  {
+    "model": "mixed_curriculum",
+    "steps_since_last_observation": 8,
+    "nmse_mean": 0.7096682612961942
+  },
+  {
+    "model": "fitted_ar",
+    "steps_since_last_observation": 1,
+    "nmse_mean": 0.22194748506519332
+  },
+  {
+    "model": "fitted_ar",
+    "steps_since_last_observation": 2,
+    "nmse_mean": 0.4127694455022592
+  },
+  {
+    "model": "fitted_ar",
+    "steps_since_last_observation": 3,
+    "nmse_mean": 0.532776020465943
+  },
+  {
+    "model": "fitted_ar",
+    "steps_since_last_observation": 4,
+    "nmse_mean": 0.6967019938469372
+  },
+  {
+    "model": "fitted_ar",
+    "steps_since_last_observation": 5,
+    "nmse_mean": 0.8772509818472708
+  },
+  {
+    "model": "fitted_ar",
+    "steps_since_last_observation": 6,
+    "nmse_mean": 0.9856366683168768
+  },
+  {
+    "model": "fitted_ar",
+    "steps_since_last_observation": 7,
+    "nmse_mean": 0.8305522063187611
+  },
+  {
+    "model": "fitted_ar",
+    "steps_since_last_observation": 8,
+    "nmse_mean": 0.8181618454722929
+  },
+  {
+    "model": "known_ar",
+    "steps_since_last_observation": 1,
+    "nmse_mean": 0.20790705504397375
+  },
+  {
+    "model": "known_ar",
+    "steps_since_last_observation": 2,
+    "nmse_mean": 0.40095412384573476
+  },
+  {
+    "model": "known_ar",
+    "steps_since_last_observation": 3,
+    "nmse_mean": 0.5132388500121164
+  },
+  {
+    "model": "known_ar",
+    "steps_since_last_observation": 4,
+    "nmse_mean": 0.711734227100565
+  },
+  {
+    "model": "known_ar",
+    "steps_since_last_observation": 5,
+    "nmse_mean": 0.8742969495447004
+  },
+  {
+    "model": "known_ar",
+    "steps_since_last_observation": 6,
+    "nmse_mean": 0.9741651703590195
+  },
+  {
+    "model": "known_ar",
+    "steps_since_last_observation": 7,
+    "nmse_mean": 0.8558222888207805
+  },
+  {
+    "model": "known_ar",
+    "steps_since_last_observation": 8,
+    "nmse_mean": 0.8495980109278299
+  }
+]

@@ -1,0 +1,64 @@
+[
+  {
+    "model": "original_mix",
+    "before": 0.5556818959124695,
+    "after": 0.5532999406842086,
+    "change_percent": -0.42865445964359594,
+    "selected_steps": [
+      2000,
+      2800,
+      3600
+    ]
+  },
+  {
+    "model": "short_gaps",
+    "before": 0.6420059561047264,
+    "after": 0.6669732085905712,
+    "change_percent": 3.888944058608068,
+    "selected_steps": [
+      400,
+      2000,
+      3000
+    ]
+  },
+  {
+    "model": "tail_only",
+    "before": 0.6219943006976391,
+    "after": 0.6219943006976391,
+    "change_percent": 0.0,
+    "selected_steps": [
+      1800,
+      1800,
+      1400
+    ]
+  },
+  {
+    "model": "mixed_fixed",
+    "before": 0.5618232594979079,
+    "after": 0.5305613865350901,
+    "change_percent": -5.564360754796094,
+    "selected_steps": [
+      3200,
+      2600,
+      3200
+    ]
+  },
+  {
+    "model": "mixed_curriculum",
+    "before": 0.545200238883782,
+    "after": 0.5102386617348422,
+    "change_percent": -6.412612221248926,
+    "selected_steps": [
+      2200,
+      2600,
+      3600
+    ]
+  },
+  {
+    "model": "fitted_ar",
+    "before": 0.48307810403710033,
+    "after": 0.48307810403710033,
+    "change_percent": 0.0,
+    "selected_steps": []
+  }
+]
